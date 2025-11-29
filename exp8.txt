@@ -1,3 +1,4 @@
 Line 1: Og content
 Line 2: Feature A
 Line 3: Feature B
+Line 4: Fixed a bug
